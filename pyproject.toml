@@ -1,0 +1,21 @@
+[project]
+name = "langgraph-course"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "langchain>=1.0.8",
+    "langchain-google-genai>=3.1.0",
+    "langgraph>=1.0.3",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.1.0",
+    "langgraph-cli[inmem]>=0.4.7",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["*"]
